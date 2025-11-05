@@ -1,0 +1,19 @@
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Env & Secrets
+.env
+.env.local
+*.key
+*.pem
+*.json.key
+keypair.json
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
